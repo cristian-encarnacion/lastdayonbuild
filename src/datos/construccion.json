@@ -1,0 +1,293 @@
+[
+  {
+    "id": "suelo",
+    "nombre": "Suelo",
+    "nombreEn": "Floor",
+    "tipo": "suelo",
+    "orden": 1,
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Floor",
+    "fechaVerificacion": "2026-11-30",
+    "niveles": [
+      {
+        "nivel": 1,
+        "nombreMaterial": "Suelo de madera",
+        "nombreMaterialEn": "Wooden Floor",
+        "costo": [
+          { "materialId": "tronco_pino", "cantidad": 1 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Floor",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 2,
+        "nombreMaterial": "Suelo de tablones",
+        "nombreMaterialEn": "Boarded Floor",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 5 },
+          { "materialId": "tablon_pino", "cantidad": 5 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Floor",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 3,
+        "nombreMaterial": "Suelo de piedra",
+        "nombreMaterialEn": "Stone Floor",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 20 },
+          { "materialId": "tablon_pino", "cantidad": 5 },
+          { "materialId": "placa_hierro", "cantidad": 10 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Floor",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 4,
+        "nombreMaterial": "Suelo de hierro",
+        "nombreMaterialEn": "Iron Floor",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 20 },
+          { "materialId": "tablon_pino", "cantidad": 5 },
+          { "materialId": "placa_hierro", "cantidad": 20 },
+          { "materialId": "placa_acero", "cantidad": 15 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Floor",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 5,
+        "nombreMaterial": "Suelo reforzado",
+        "nombreMaterialEn": "Reinforced Floor",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 20 },
+          { "materialId": "tablon_pino", "cantidad": 5 },
+          { "materialId": "placa_hierro", "cantidad": 30 },
+          { "materialId": "placa_acero", "cantidad": 15 },
+          { "materialId": "tablon_fresno", "cantidad": 20 },
+          { "materialId": "barra_titanio", "cantidad": 10 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Floor",
+        "fechaVerificacion": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "pared",
+    "nombre": "Pared",
+    "nombreEn": "Wall",
+    "tipo": "pared",
+    "orden": 2,
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Wall",
+    "fechaVerificacion": "2026-11-30",
+    "niveles": [
+      {
+        "nivel": 1,
+        "nombreMaterial": "Pared de madera",
+        "nombreMaterialEn": "Wooden Wall",
+        "costo": [
+          { "materialId": "tronco_pino", "cantidad": 1 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Wall",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 2,
+        "nombreMaterial": "Pared de tablones",
+        "nombreMaterialEn": "Boarded Wall",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 5 },
+          { "materialId": "tablon_pino", "cantidad": 10 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Wall",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 3,
+        "nombreMaterial": "Pared de piedra",
+        "nombreMaterialEn": "Stone Wall",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 20 },
+          { "materialId": "tablon_pino", "cantidad": 10 },
+          { "materialId": "tablon_roble", "cantidad": 10 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Wall",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 4,
+        "nombreMaterial": "Muro de hierro",
+        "nombreMaterialEn": "Iron Wall",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 20 },
+          { "materialId": "tablon_pino", "cantidad": 10 },
+          { "materialId": "tablon_roble", "cantidad": 10 },
+          { "materialId": "placa_acero", "cantidad": 20 },
+          { "materialId": "placa_aluminio", "cantidad": 15 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Wall",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 5,
+        "nombreMaterial": "Pared reforzada",
+        "nombreMaterialEn": "Reinforced Wall",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 20 },
+          { "materialId": "tablon_pino", "cantidad": 10 },
+          { "materialId": "tablon_roble", "cantidad": 10 },
+          { "materialId": "placa_acero", "cantidad": 30 },
+          { "materialId": "placa_aluminio", "cantidad": 15 },
+          { "materialId": "ladrillo", "cantidad": 20 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Wall",
+        "fechaVerificacion": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "puerta",
+    "nombre": "Puerta",
+    "nombreEn": "Door",
+    "tipo": "puerta",
+    "orden": 3,
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Door",
+    "fechaVerificacion": "2026-11-30",
+    "niveles": [
+      {
+        "nivel": 1,
+        "nombreMaterial": "Puerta de madera",
+        "nombreMaterialEn": "Wooden Door",
+        "costo": [
+          { "materialId": "tronco_pino", "cantidad": 1 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Door",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 2,
+        "nombreMaterial": "Puerta de tablones",
+        "nombreMaterialEn": "Boarded Door",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 10 },
+          { "materialId": "tablon_pino", "cantidad": 20 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Door",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 3,
+        "nombreMaterial": "Puerta de piedra",
+        "nombreMaterialEn": "Stone Door",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 30 },
+          { "materialId": "tablon_pino", "cantidad": 20 },
+          { "materialId": "tablon_roble", "cantidad": 20 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Door",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 4,
+        "nombreMaterial": "Puerta de hierro",
+        "nombreMaterialEn": "Iron Door",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 30 },
+          { "materialId": "tablon_pino", "cantidad": 20 },
+          { "materialId": "tablon_roble", "cantidad": 20 },
+          { "materialId": "placa_acero", "cantidad": 25 },
+          { "materialId": "placa_aluminio", "cantidad": 20 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Door",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 5,
+        "nombreMaterial": "Puerta reforzada",
+        "nombreMaterialEn": "Reinforced Door",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 20 },
+          { "materialId": "tablon_pino", "cantidad": 20 },
+          { "materialId": "tablon_roble", "cantidad": 20 },
+          { "materialId": "placa_acero", "cantidad": 30 },
+          { "materialId": "placa_aluminio", "cantidad": 15 },
+          { "materialId": "ladrillo", "cantidad": 15 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Door",
+        "fechaVerificacion": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "ventana",
+    "nombre": "Ventana",
+    "nombreEn": "Window",
+    "tipo": "ventana",
+    "orden": 4,
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Window",
+    "fechaVerificacion": "2026-11-30",
+    "niveles": [
+      {
+        "nivel": 1,
+        "nombreMaterial": "Ventana de madera",
+        "nombreMaterialEn": "Wooden Window",
+        "costo": [
+          { "materialId": "tronco_pino", "cantidad": 1 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Window",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 2,
+        "nombreMaterial": "Ventana de tablones",
+        "nombreMaterialEn": "Boarded Window",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 5 },
+          { "materialId": "tablon_pino", "cantidad": 10 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Window",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 3,
+        "nombreMaterial": "Ventana de piedra",
+        "nombreMaterialEn": "Stone Window",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 20 },
+          { "materialId": "tablon_pino", "cantidad": 10 },
+          { "materialId": "tablon_roble", "cantidad": 10 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Window",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 4,
+        "nombreMaterial": "Ventana de hierro",
+        "nombreMaterialEn": "Iron Window",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 20 },
+          { "materialId": "tablon_pino", "cantidad": 10 },
+          { "materialId": "tablon_roble", "cantidad": 10 },
+          { "materialId": "placa_acero", "cantidad": 20 },
+          { "materialId": "placa_aluminio", "cantidad": 15 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Window",
+        "fechaVerificacion": "2026-11-30"
+      },
+      {
+        "nivel": 5,
+        "nombreMaterial": "Ventana reforzada",
+        "nombreMaterialEn": "Reinforced Window",
+        "costo": [
+          { "materialId": "ladrillo_piedra", "cantidad": 20 },
+          { "materialId": "tablon_pino", "cantidad": 10 },
+          { "materialId": "tablon_roble", "cantidad": 10 },
+          { "materialId": "placa_acero", "cantidad": 20 },
+          { "materialId": "placa_aluminio", "cantidad": 15 },
+          { "materialId": "ladrillo", "cantidad": 20 }
+        ],
+        "url": "https://last-day-on-earth-survival.fandom.com/wiki/Window",
+        "fechaVerificacion": "2026-11-30"
+      }
+    ]
+  }
+]

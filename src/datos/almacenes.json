@@ -1,0 +1,762 @@
+[
+  {
+    "id": "tronco_pino",
+    "nombre": "Tronco de pino",
+    "nombreEn": "Pine Log",
+    "tipo": "basico",
+    "icono": "trees",
+    "color": "#9C7244",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Pine_Log",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "tablon_pino",
+    "nombre": "Tablón de pino",
+    "nombreEn": "Pine Plank",
+    "tipo": "basico",
+    "icono": "layers",
+    "color": "#B88450",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Pine_Plank",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "piedra_caliza",
+    "nombre": "Piedra caliza",
+    "nombreEn": "Limestone",
+    "tipo": "basico",
+    "icono": "mountain",
+    "color": "#8E959D",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Limestone",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "ladrillo_piedra",
+    "nombre": "Ladrillo de piedra",
+    "nombreEn": "Stone Brick",
+    "tipo": "basico",
+    "icono": "grid",
+    "color": "#7D848C",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Stone_Brick",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "mineral_hierro",
+    "nombre": "Mineral de hierro",
+    "nombreEn": "Iron Ore",
+    "tipo": "basico",
+    "icono": "mountain",
+    "color": "#6D7682",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Iron_Ore",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "fibra_vegetal",
+    "nombre": "Fibra vegetal",
+    "nombreEn": "Plant Fiber",
+    "tipo": "basico",
+    "icono": "sprout",
+    "color": "#6D8C4A",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Plant_Fiber",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "tela",
+    "nombre": "Trozo de tela",
+    "nombreEn": "Piece of Cloth",
+    "tipo": "basico",
+    "icono": "shirt",
+    "color": "#B9B2A2",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Piece_of_Cloth",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "chatarra",
+    "nombre": "Chatarra",
+    "nombreEn": "Scrap Metal",
+    "tipo": "basico",
+    "icono": "cog",
+    "color": "#64707D",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Scrap_Metal",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "piezas_goma",
+    "nombre": "Piezas de goma",
+    "nombreEn": "Rubber Parts",
+    "tipo": "basico",
+    "icono": "circle",
+    "color": "#454A52",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Rubber_Parts",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "bombilla",
+    "nombre": "Bombilla",
+    "nombreEn": "Light Bulb",
+    "tipo": "basico",
+    "icono": "lightbulb",
+    "color": "#D4B15F",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Light_Bulb",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "barra_hierro",
+    "nombre": "Barra de hierro",
+    "nombreEn": "Iron Bar",
+    "tipo": "basico",
+    "icono": "minus",
+    "color": "#737E8C",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Iron_Bar",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "placa_hierro",
+    "nombre": "Placa de hierro",
+    "nombreEn": "Iron Plate",
+    "tipo": "basico",
+    "icono": "square",
+    "color": "#5C6878",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Iron_Plate",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "tornillos",
+    "nombre": "Tornillos",
+    "nombreEn": "Bolts",
+    "tipo": "basico",
+    "icono": "wrench",
+    "color": "#8A929B",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Bolts",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "clavos",
+    "nombre": "Clavos",
+    "nombreEn": "Nails",
+    "tipo": "basico",
+    "icono": "hammer",
+    "color": "#949BA3",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Nails",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "tablon_roble",
+    "nombre": "Tablón de roble",
+    "nombreEn": "Oak Plank",
+    "tipo": "especial",
+    "icono": "layers",
+    "color": "#8B5A2B",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Oak_Plank",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "barra_aluminio",
+    "nombre": "Barra de aluminio",
+    "nombreEn": "Aluminium Bar",
+    "tipo": "especial",
+    "icono": "minus",
+    "color": "#94A3B8",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Aluminium_Bar",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "placa_aluminio",
+    "nombre": "Placa de aluminio",
+    "nombreEn": "Aluminium Plate",
+    "tipo": "especial",
+    "icono": "shield",
+    "color": "#A3B1BF",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Aluminium_Plate",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "barra_acero",
+    "nombre": "Barra de acero",
+    "nombreEn": "Steel Bar",
+    "tipo": "especial",
+    "icono": "minus",
+    "color": "#4F5D6B",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Steel_Bar",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "placa_acero",
+    "nombre": "Placa de acero",
+    "nombreEn": "Steel Plate",
+    "tipo": "especial",
+    "icono": "shield",
+    "color": "#3F4B57",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Steel_Plate",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "tablon_fresno",
+    "nombre": "Tablón de fresno",
+    "nombreEn": "Ash Plank",
+    "tipo": "especial",
+    "icono": "layers",
+    "color": "#6E4A35",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Ash_Plank",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "ladrillo",
+    "nombre": "Ladrillo",
+    "nombreEn": "Brick",
+    "tipo": "especial",
+    "icono": "box",
+    "color": "#8C4234",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Brick",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "barra_titanio",
+    "nombre": "Barra de titanio",
+    "nombreEn": "Titanium Bar",
+    "tipo": "especial",
+    "icono": "hexagon",
+    "color": "#7B8A9C",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Titanium_Bar",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "cuerda",
+    "nombre": "Cuerda",
+    "nombreEn": "Rope",
+    "tipo": "basico",
+    "icono": "circle",
+    "color": "#B69D74",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Rope",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "pegamento",
+    "nombre": "Pegamento",
+    "nombreEn": "Adhesive",
+    "tipo": "basico",
+    "icono": "box",
+    "color": "#D97706",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Adhesive",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "cinta_aislante",
+    "nombre": "Cinta aislante",
+    "nombreEn": "Duct Tape",
+    "tipo": "basico",
+    "icono": "circle",
+    "color": "#3B82F6",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Duct_Tape",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "tela_gruesa",
+    "nombre": "Tela gruesa",
+    "nombreEn": "Thick Fabric",
+    "tipo": "basico",
+    "icono": "shirt",
+    "color": "#8C7A65",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Thick_Fabric",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "plastico",
+    "nombre": "Plástico",
+    "nombreEn": "Plastic",
+    "tipo": "basico",
+    "icono": "box",
+    "color": "#60A5FA",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Plastic",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "cableado",
+    "nombre": "Cableado",
+    "nombreEn": "Wiring",
+    "tipo": "basico",
+    "icono": "minus",
+    "color": "#EF4444",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Wiring",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "rodamientos",
+    "nombre": "Rodamientos",
+    "nombreEn": "Ball Bearing",
+    "tipo": "basico",
+    "icono": "cog",
+    "color": "#94A3B8",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Ball_Bearing",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "lata_vacia",
+    "nombre": "Lata vacía",
+    "nombreEn": "Empty Can",
+    "tipo": "basico",
+    "icono": "box",
+    "color": "#9CA3AF",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Empty_Can",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "alambre_aluminio",
+    "nombre": "Alambre de aluminio",
+    "nombreEn": "Aluminium Wire",
+    "tipo": "especial",
+    "icono": "minus",
+    "color": "#CBD5E1",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Aluminium_Wire",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "tuberia",
+    "nombre": "Tubería",
+    "nombreEn": "Pipes",
+    "tipo": "especial",
+    "icono": "wrench",
+    "color": "#64748B",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Pipes",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "transistor",
+    "nombre": "Transistor",
+    "nombreEn": "Transistor",
+    "tipo": "basico",
+    "icono": "cog",
+    "color": "#38BDF8",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Transistor",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "cuero",
+    "nombre": "Cuero",
+    "nombreEn": "Leather",
+    "tipo": "basico",
+    "icono": "shirt",
+    "color": "#78350F",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Leather",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "llave_inglesa",
+    "nombre": "Llave inglesa",
+    "nombreEn": "Wrench",
+    "tipo": "basico",
+    "icono": "wrench",
+    "color": "#94A3B8",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Wrench",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "martillo",
+    "nombre": "Martillo",
+    "nombreEn": "Hammer",
+    "tipo": "basico",
+    "icono": "hammer",
+    "color": "#64748B",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Hammer",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "botella_agua",
+    "nombre": "Botella de agua",
+    "nombreEn": "Bottle of Water",
+    "tipo": "basico",
+    "icono": "circle",
+    "color": "#0EA5E9",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Bottle_of_Water",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "barra_cobre",
+    "nombre": "Barra de cobre",
+    "nombreEn": "Copper Bar",
+    "tipo": "especial",
+    "icono": "minus",
+    "color": "#C26A3A",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Copper_Bar",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "placa_plomo",
+    "nombre": "Placa de plomo",
+    "nombreEn": "Lead Plate",
+    "tipo": "especial",
+    "icono": "shield",
+    "color": "#475569",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Lead_Plate",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "turba",
+    "nombre": "Turba",
+    "nombreEn": "Peat",
+    "tipo": "especial",
+    "icono": "mountain",
+    "color": "#451A03",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Peat",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "brote",
+    "nombre": "Brote",
+    "nombreEn": "Sprout",
+    "tipo": "especial",
+    "icono": "sprout",
+    "color": "#22C55E",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Sprout",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "cuero_crudo",
+    "nombre": "Cuero crudo",
+    "nombreEn": "Animal Rawhide",
+    "tipo": "basico",
+    "icono": "shirt",
+    "color": "#92400E",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Animal_Rawhide",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "botella_vacia",
+    "nombre": "Botella vacía",
+    "nombreEn": "Empty Bottle",
+    "tipo": "basico",
+    "icono": "circle",
+    "color": "#93C5FD",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Empty_Bottle",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "semillas",
+    "nombre": "Semillas",
+    "nombreEn": "Seeds",
+    "tipo": "basico",
+    "icono": "sprout",
+    "color": "#84CC16",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Seeds",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "gasolina",
+    "nombre": "Gasolina",
+    "nombreEn": "Gasoline",
+    "tipo": "basico",
+    "icono": "box",
+    "color": "#EF4444",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Gasoline",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "alcohol",
+    "nombre": "Alcohol",
+    "nombreEn": "Alcohol",
+    "tipo": "basico",
+    "icono": "circle",
+    "color": "#38BDF8",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Alcohol",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "mochila_basica",
+    "nombre": "Mochila básica",
+    "nombreEn": "Basic Backpack",
+    "tipo": "basico",
+    "icono": "box",
+    "color": "#A16207",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Basic_Backpack",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "muelle",
+    "nombre": "Muelle",
+    "nombreEn": "Springs",
+    "tipo": "basico",
+    "icono": "cog",
+    "color": "#9CA3AF",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Springs",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "rueda_camion",
+    "nombre": "Rueda de camión",
+    "nombreEn": "Truck Wheel",
+    "tipo": "basico",
+    "icono": "circle",
+    "color": "#3F3F46",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Truck_Wheel",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "goma",
+    "nombre": "Goma",
+    "nombreEn": "Rubber",
+    "tipo": "especial",
+    "icono": "square",
+    "color": "#334155",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Rubber",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "aceite_armas",
+    "nombre": "Aceite de armas",
+    "nombreEn": "Gun Oil",
+    "tipo": "especial",
+    "icono": "box",
+    "color": "#B45309",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Gun_Oil",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "bateria_coche",
+    "nombre": "Batería de coche",
+    "nombreEn": "Car Battery",
+    "tipo": "especial",
+    "icono": "box",
+    "color": "#DC2626",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Car_Battery",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "tronco_fresno",
+    "nombre": "Tronco de fresno",
+    "nombreEn": "Ash Log",
+    "tipo": "especial",
+    "icono": "trees",
+    "color": "#78350F",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Ash_Log",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "tela_protectora",
+    "nombre": "Tela protectora",
+    "nombreEn": "Protective Fabric",
+    "tipo": "especial",
+    "icono": "shirt",
+    "color": "#4B5563",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Protective_Fabric",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "compuesto_carbono",
+    "nombre": "Compuesto de carbono",
+    "nombreEn": "Carbon Composite",
+    "tipo": "especial",
+    "icono": "shield",
+    "color": "#1E293B",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Carbon_Composite",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "aleacion_titanio",
+    "nombre": "Aleación de titanio",
+    "nombreEn": "Titanium Alloy",
+    "tipo": "especial",
+    "icono": "hexagon",
+    "color": "#64748B",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Titanium_Alloy",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "yodo",
+    "nombre": "Yodo",
+    "nombreEn": "Iodine",
+    "tipo": "especial",
+    "icono": "circle",
+    "color": "#9333EA",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Iodine",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "halita",
+    "nombre": "Halita",
+    "nombreEn": "Halite",
+    "tipo": "especial",
+    "icono": "mountain",
+    "color": "#E2E8F0",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Halite",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "filtro_aire",
+    "nombre": "Filtro de aire",
+    "nombreEn": "Air Filter",
+    "tipo": "especial",
+    "icono": "box",
+    "color": "#0284C7",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Air_Filter",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "componentes_alta_tecnologia",
+    "nombre": "Componentes de alta tecnología",
+    "nombreEn": "Hi-Tech Components",
+    "tipo": "especial",
+    "icono": "cog",
+    "color": "#0EA5E9",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Hi-Tech_Components",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "cable_hierro",
+    "nombre": "Cable de hierro",
+    "nombreEn": "Iron Wire",
+    "tipo": "especial",
+    "icono": "minus",
+    "color": "#71717A",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Iron_Wire",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "controlador_vuelo",
+    "nombre": "Controlador de vuelo",
+    "nombreEn": "Flight Controller",
+    "tipo": "especial",
+    "icono": "cog",
+    "color": "#6366F1",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Flight_Controller",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "cristal",
+    "nombre": "Cristal",
+    "nombreEn": "Glass",
+    "tipo": "especial",
+    "icono": "square",
+    "color": "#BAE6FD",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Glass",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "rueda_atv",
+    "nombre": "Rueda de todoterreno",
+    "nombreEn": "ATV Wheel",
+    "tipo": "especial",
+    "icono": "circle",
+    "color": "#374151",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/ATV_Wheel",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "cilindro_gas",
+    "nombre": "Cilindro de gas",
+    "nombreEn": "Gas Cylinder",
+    "tipo": "especial",
+    "icono": "box",
+    "color": "#EA580C",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Gas_Cylinder",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "transmision_atv",
+    "nombre": "Transmisión de todoterreno",
+    "nombreEn": "ATV Transmission",
+    "tipo": "especial",
+    "icono": "cog",
+    "color": "#475569",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/ATV_Transmission",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "pieza_motor",
+    "nombre": "Pieza de motor",
+    "nombreEn": "Engine Part",
+    "tipo": "especial",
+    "icono": "cog",
+    "color": "#52525B",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Engine_Part",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "engranaje",
+    "nombre": "Engranaje",
+    "nombreEn": "Cog",
+    "tipo": "especial",
+    "icono": "cog",
+    "color": "#6B7280",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Cog",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "horquilla_moto",
+    "nombre": "Horquilla de moto",
+    "nombreEn": "Chopper Fork",
+    "tipo": "especial",
+    "icono": "wrench",
+    "color": "#94A3B8",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Chopper_Fork",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "deposito_moto",
+    "nombre": "Depósito de moto",
+    "nombreEn": "Chopper Gas Tank",
+    "tipo": "especial",
+    "icono": "box",
+    "color": "#B91C1C",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Chopper_Gas_Tank",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "rueda_moto",
+    "nombre": "Rueda de moto",
+    "nombreEn": "Chopper Wheel",
+    "tipo": "especial",
+    "icono": "circle",
+    "color": "#27272A",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Chopper_Wheel",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "motor_lancha",
+    "nombre": "Motor de lancha",
+    "nombreEn": "Boat Engine",
+    "tipo": "especial",
+    "icono": "cog",
+    "color": "#2563EB",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Boat_Engine",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "bidon_combustible",
+    "nombre": "Bidón de combustible",
+    "nombreEn": "Fuel Canister",
+    "tipo": "especial",
+    "icono": "box",
+    "color": "#DC2626",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Fuel_Canister",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "bomba_agua",
+    "nombre": "Bomba",
+    "nombreEn": "Pump",
+    "tipo": "especial",
+    "icono": "wrench",
+    "color": "#0891B2",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Pump",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "pintura_verde",
+    "nombre": "Pintura verde",
+    "nombreEn": "Green Paint",
+    "tipo": "especial",
+    "icono": "circle",
+    "color": "#16A34A",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Green_Paint",
+    "fechaVerificacion": "2026-11-30"
+  },
+  {
+    "id": "seta_comestible",
+    "nombre": "Seta comestible",
+    "nombreEn": "Edible Mushroom",
+    "tipo": "especial",
+    "icono": "sprout",
+    "color": "#D97706",
+    "url": "https://last-day-on-earth-survival.fandom.com/wiki/Edible_Mushroom",
+    "fechaVerificacion": "2026-11-30"
+  }
+]

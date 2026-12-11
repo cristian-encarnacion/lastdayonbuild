@@ -1,0 +1,43 @@
+# Dependencias
+node_modules/
+
+# Build / salida
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun-debug.log*
+
+# Cachés y tooling
+.vite/
+.cache/
+.eslintcache
+*.tgz
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Agentes locales
+.opencode/
+.claude/
